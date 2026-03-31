@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EventHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎟️ EventHub</h1>
+  <p>Smart Booking Portal</p>
+</header>
+
+<!-- Dashboard -->
+<section class="dashboard">
+  <div class="card">
+    <h3>Total Events</h3>
+    <p id="totalEvents">0</p>
+  </div>
+  <div class="card">
+    <h3>Total Bookings</h3>
+    <p id="totalBookings">0</p>
+  </div>
+  <div class="card">
+    <h3>Seats Booked</h3>
+    <p id="totalSeats">0</p>
+  </div>
+  <div class="card">
+    <h3>Revenue</h3>
+    <p>₹<span id="revenue">0</span></p>
+  </div>
+</section>
+
+<!-- Search -->
+<section class="search-box">
+  <input type="text" id="search" placeholder="Search events...">
+</section>
+
+<!-- Events -->
+<section id="events" class="events"></section>
+
+<!-- Records -->
+<section class="records">
+  <h2>Booking Records</h2>
+  <ul id="bookingList"></ul>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
